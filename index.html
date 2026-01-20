@@ -1,0 +1,1451 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EquipMed</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-white">
+    <div
+      class="border-b border-gray-100 py-2.5 text-[12px] md:text-[13px] text-gray-500 bg-white"
+    >
+      <div
+        class="container mx-auto flex flex-col sm:flex-row justify-between px-4 lg:px-12 items-center"
+      >
+        <div class="flex items-center mb-2 sm:mb-0">
+          <span style="margin-right: 1.5rem"
+            ><i
+              class="fa-regular fa-clock text-[#4DBCC1]"
+              style="margin-right: 6px"
+            ></i>
+            Mon-Fri 8:00-18:00 / Sun 8:00-14:00</span
+          >
+          <span class="hidden md:inline"
+            ><i
+              class="fa-solid fa-phone text-[#4DBCC1]"
+              style="margin-right: 6px"
+            ></i>
+            <a href="tel:1-800-458-56987"> 1-800-458-56987</a></span
+          >
+        </div>
+        <div class="flex items-center space-x-4">
+          <a href="#" class="hover:text-[#7D66D9]"
+            ><i class="fa-brands fa-facebook-f"></i
+          ></a>
+          <a href="#" class="hover:text-[#7D66D9]"
+            ><i class="fa-brands fa-x-twitter"></i
+          ></a>
+          <a href="#" class="hover:text-[#7D66D9]"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="sticky-header">
+      <nav
+        class="container mx-auto flex items-center justify-between px-4 lg:px-12 py-5"
+      >
+        <div class="text-3xl font-bold">
+          <a href="index.html">
+            <span class="text-[#7D66D9]">Equip</span
+            ><span class="text-[#4DBCC1]">Med</span></a
+          >
+        </div>
+        <ul class="hidden lg:flex items-center font-semibold text-gray-800">
+          <li class="nav-link-item" style="margin-left: 0">
+            <a href="index.html" class="nav-underline active-link">Home</a>
+          </li>
+          <li class="nav-link-item">
+            <a href="#about" class="nav-underline">About Us</a>
+          </li>
+          <li class="nav-link-item">
+            <a href="#shop" class="nav-underline">Shop</a>
+          </li>
+          <li class="nav-link-item">
+            <a href="#blog" class="nav-underline">Blog</a>
+          </li>
+          <li class="nav-link-item">
+            <a href="#contact" class="nav-underline">Contact Us</a>
+          </li>
+        </ul>
+        <div class="flex items-center space-x-6">
+          <button class="relative text-2xl hover:text-[#4DBCC1]">
+            <i class="fa-solid fa-cart-shopping"></i
+            ><span
+              class="absolute -top-1 -right-2 bg-black text-white text-[9px] w-4 h-4 rounded-full flex items-center justify-center"
+              >+</span
+            >
+          </button>
+          <button class="text-2xl hover:text-[#4DBCC1]">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+          <button id="open-btn-mobile" class="lg:hidden text-2xl">
+            <i class="fa-solid fa-bars-staggered"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <div class="overlay-mask fixed inset-0"></div>
+    <div
+      id="side-panel-mobile"
+      class="fixed top-0 right-0 h-screen bg-white z-50 shadow-2xl flex flex-col items-center justify-center space-y-8"
+    >
+      <button id="close-btn-mobile" class="absolute top-8 right-8 text-3xl">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <a
+        href="index.html"
+        class="text-3xl font-extrabold active-link nav-underline"
+        >Home</a
+      >
+      <a href="#" class="text-3xl font-extrabold text-gray-800 nav-underline"
+        >About Us</a
+      >
+      <a href="#" class="text-3xl font-extrabold text-gray-800 nav-underline"
+        >Shop</a
+      >
+      <a href="#" class="text-3xl font-extrabold text-gray-800 nav-underline"
+        >Blog</a
+      >
+      <a href="#" class="text-3xl font-extrabold text-gray-800 nav-underline"
+        >Contact Us</a
+      >
+    </div>
+
+    <main>
+      <!-- Hero Section Starts -->
+      <section
+        class="container mx-auto px-4 lg:px-12 py-5 md:py-5 flex flex-col lg:flex-row items-center"
+      >
+        <div class="w-full lg:w-3/5 text-center lg:text-left">
+          <h1
+            class="text-4xl md:text-6xl font-extrabold text-[#1a1a1a] leading-tight"
+          >
+            Empowering <span class="text-[#7D66D9]">Healthcare</span> With
+            <span class="text-[#7D66D9]">Reliable</span> Medical Technology.
+          </h1>
+          <p class="mt-8 text-gray-500 text-lg max-w-xl mx-auto lg:mx-0">
+            Explore World-Class Medical Equipment Designed For Precision,
+            Safety, And Performance.
+          </p>
+          <div
+            class="mt-10 flex flex-wrap justify-center lg:justify-start gap-5"
+          >
+            <button
+              class="bg-[#4DBCC1] text-white px-10 py-4 rounded-full font-bold shadow-lg hover:bg-[#3da4a8] transition"
+            >
+              Shop Now <i class="fa-solid fa-arrow-right ml-2"></i>
+            </button>
+            <button
+              class="border-2 border-[#4DBCC1] text-[#4DBCC1] px-10 py-4 rounded-full font-bold hover:bg-[#4DBCC1] hover:text-white transition"
+            >
+              Request A Quote <i class="fa-solid fa-arrow-right ml-2"></i>
+            </button>
+          </div>
+          <div class="mt-16 grid grid-cols-2 gap-10">
+            <div>
+              <div class="text-5xl font-extrabold text-[#7D66D9]">500+</div>
+              <div class="text-[13px] font-bold uppercase mt-1">
+                Surgical Instruments
+              </div>
+            </div>
+            <div>
+              <div class="text-5xl font-extrabold text-[#7D66D9]">10k+</div>
+              <div class="text-[13px] font-bold uppercase mt-1">
+                Orders Delivered
+              </div>
+            </div>
+            <div>
+              <div class="text-5xl font-extrabold text-[#7D66D9]">25+</div>
+              <div class="text-[13px] font-bold uppercase mt-1">
+                Countries Served
+              </div>
+            </div>
+            <div>
+              <div class="text-5xl font-extrabold text-[#7D66D9]">1.5k+</div>
+              <div class="text-[13px] font-bold uppercase mt-1">
+                Facilities Supplied
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="w-full lg:w-2/5 flex justify-center mt-12 lg:mt-0 relative">
+          <div class="w-full aspect-[3/4] overflow-hidden">
+            <img
+              src="images/hero-img.png"
+              class="w-full h-full object-content"
+              alt="img"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+      <!-- Hero Section Ends -->
+
+      <!-- explore section starts -->
+      <section class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-wrap items-end mb-24">
+          <div class="w-full lg:w-1/2 mb-6 lg:mb-0">
+            <span
+              class="text-indigo-600 font-bold tracking-widest text-xs uppercase"
+              >Top Quality</span
+            >
+            <h1 class="text-4xl md:text-5xl font-bold text-slate-800 mt-2">
+              Explore Our Medical Solutions
+            </h1>
+          </div>
+          <div class="w-full lg:w-1/2 lg:pl-12">
+            <p class="text-gray-600 text-lg max-w-md">
+              From Essential Disposables To Advanced Diagnostic Systems — Find
+              Everything Your Facility Needs To Deliver Quality Care.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap -mx-4 mt-10">
+          <div class="w-full sm:w-1/2 lg:w-1/4 px-4 mb-24 lg:mb-0">
+            <div
+              class="card-gradient relative rounded-3xl pt-16 pb-10 px-6 text-center text-white h-full shadow-lg"
+            >
+              <div class="icon-circle shadow-md">
+                <div class="inner-circle">
+                  <i class="fas fa-heart-pulse text-indigo-500 text-3xl"></i>
+                </div>
+              </div>
+              <h3 class="text-xl font-bold mb-4">Diagnostics Devices</h3>
+              <p class="text-sm opacity-90 mb-10 min-h-[48px]">
+                Stethoscope, Pulse Oximeter, Otoscope...
+              </p>
+              <a
+                href="#"
+                class="card-link bg-white text-cyan-600 font-bold py-3 px-8 rounded-full inline-flex items-center text-sm uppercase tracking-wide"
+              >
+                See All <i class="fas fa-arrow-right ml-2 text-xs"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="w-full sm:w-1/2 lg:w-1/4 px-4 mb-24 lg:mb-0">
+            <div
+              class="card-gradient relative rounded-3xl pt-16 pb-10 px-6 text-center text-white h-full shadow-lg"
+            >
+              <div class="icon-circle shadow-md">
+                <div class="inner-circle">
+                  <i class="fas fa-kit-medical text-indigo-500 text-3xl"></i>
+                </div>
+              </div>
+              <h3 class="text-xl font-bold mb-4">Surgical Instruments</h3>
+              <p class="text-sm opacity-90 mb-10 min-h-[48px]">
+                Scalpels, Forceps, Retractors...
+              </p>
+              <a
+                href="#"
+                class="card-link bg-white text-cyan-600 font-bold py-3 px-8 rounded-full inline-flex items-center text-sm uppercase tracking-wide"
+              >
+                See All <i class="fas fa-arrow-right ml-2 text-xs"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="w-full sm:w-1/2 lg:w-1/4 px-4 mb-24 sm:mb-0">
+            <div
+              class="card-gradient relative rounded-3xl pt-16 pb-10 px-6 text-center text-white h-full shadow-lg"
+            >
+              <div class="icon-circle shadow-md">
+                <div class="inner-circle">
+                  <i class="fas fa-hospital text-indigo-500 text-3xl"></i>
+                </div>
+              </div>
+              <h3 class="text-xl font-bold mb-4">Patient Care Equipment</h3>
+              <p class="text-sm opacity-90 mb-10 min-h-[48px]">
+                Hospital Beds, Wheelchairs...
+              </p>
+              <a
+                href="#"
+                class="card-link bg-white text-cyan-600 font-bold py-3 px-8 rounded-full inline-flex items-center text-sm uppercase tracking-wide"
+              >
+                See All <i class="fas fa-arrow-right ml-2 text-xs"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="w-full sm:w-1/2 lg:w-1/4 px-4">
+            <div
+              class="card-gradient relative rounded-3xl pt-16 pb-10 px-6 text-center text-white h-full shadow-lg"
+            >
+              <div class="icon-circle shadow-md">
+                <div class="inner-circle">
+                  <i class="fas fa-microscope text-indigo-500 text-3xl"></i>
+                </div>
+              </div>
+              <h3 class="text-xl font-bold mb-4">Laboratory Equipment</h3>
+              <p class="text-sm opacity-90 mb-10 min-h-[48px]">
+                Centrifuges, Microscopes...
+              </p>
+              <a
+                href="#"
+                class="card-link bg-white text-cyan-600 font-bold py-3 px-8 rounded-full inline-flex items-center text-sm uppercase tracking-wide"
+              >
+                See All <i class="fas fa-arrow-right ml-2 text-xs"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- explore section Ends -->
+
+      <!-- About Section Starts -->
+      <section class="max-w-7xl mx-auto px-4 py-12 lg:py-10" id="about">
+        <div class="flex flex-wrap -mx-4">
+          <div class="w-full lg:w-1/2 px-4 mb-12 lg:mb-0">
+            <span
+              class="text-xs font-bold text-indigo-600 uppercase tracking-widest block mb-2"
+              >About Us</span
+            >
+            <h2
+              class="text-3xl md:text-4xl font-bold text-slate-900 mb-6 leading-tight"
+            >
+              Delivering Innovation For <br class="hidden md:block" />
+              Better Care
+            </h2>
+
+            <div class="flex items-center -mx-2">
+              <div class="w-1/2 px-2">
+                <img
+                  src="images/about-img-1.png"
+                  class="w-full object-cover"
+                  alt="img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="w-1/2 px-2">
+                <img
+                  src="images/about-img-2.png"
+                  alt="img"
+                  loading="lazy"
+                  class="w-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="w-full lg:w-1/2 px-4">
+            <p
+              class="text-gray-600 mb-20 pt-5 text-sm md:text-base lg:max-w-md"
+            >
+              At MedPro Solutions, We Are Committed To Transforming Healthcare
+              Through Advanced, Accessible, And Reliable Medical Technology.
+            </p>
+
+            <div class="flex flex-wrap -mx-2">
+              <div class="w-full sm:w-1/2 px-2 mb-4">
+                <div class="bg-cyan-50 p-6 rounded-xl h-full">
+                  <div class="text-indigo-500 mb-3">
+                    <img
+                      src="images/about-innovation.png"
+                      alt="logo"
+                      loading="lazy"
+                    />
+                  </div>
+                  <h4 class="font-bold text-indigo-900 mb-2">Innovation</h4>
+                  <p class="text-xs text-slate-600 leading-relaxed">
+                    Constantly Adopting Cutting-Edge Medical Technologies.
+                  </p>
+                </div>
+              </div>
+              <div class="w-full sm:w-1/2 px-2 mb-4">
+                <div class="bg-cyan-50 p-6 rounded-xl h-full">
+                  <div class="text-indigo-500 mb-3">
+                    <img
+                      src="images/about-integrity.png"
+                      alt="logo"
+                      loading="lazy"
+                    />
+                  </div>
+                  <h4 class="font-bold text-indigo-900 mb-2">Integrity</h4>
+                  <p class="text-xs text-slate-600 leading-relaxed">
+                    Transparent Processes, Ethical Sourcing, And Long-Term
+                    Trust.
+                  </p>
+                </div>
+              </div>
+              <div class="w-full sm:w-1/2 px-2 mb-4">
+                <div class="bg-cyan-50 p-6 rounded-xl h-full">
+                  <div class="text-indigo-500 mb-3">
+                    <img
+                      src="images/about-reliability.png"
+                      alt="logo"
+                      loading="lazy"
+                    />
+                  </div>
+                  <h4 class="font-bold text-indigo-900 mb-2">Reliability</h4>
+                  <p class="text-xs text-slate-600 leading-relaxed">
+                    On-Time Delivery, Product Warranty, And Service Support.
+                  </p>
+                </div>
+              </div>
+              <div class="w-full sm:w-1/2 px-2 mb-4">
+                <div class="bg-cyan-50 p-6 rounded-xl h-full">
+                  <div class="text-indigo-500 mb-3">
+                    <img
+                      src="images/about-expertise.png"
+                      alt="logo"
+                      loading="lazy"
+                    />
+                  </div>
+                  <h4 class="font-bold text-indigo-900 mb-2">Expertise</h4>
+                  <p class="text-xs text-slate-600 leading-relaxed">
+                    A Team Of Trained Professionals Offering Technical Guidance.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <a
+              href="#"
+              class="inline-block mt-6 bg-cyan-400 text-white px-8 py-3 rounded-full font-medium hover:bg-cyan-500 transition-colors"
+              >Explore Now →</a
+            >
+          </div>
+        </div>
+      </section>
+      <!-- About Section Ends -->
+
+      <!-- machine section starts -->
+      <section
+        class="max-w-7xl mx-auto px-4 py-12 overflow-hidden lg:py-10"
+        id="shop"
+      >
+        <div class="container mx-auto">
+          <div class="flex flex-wrap items-end mb-10">
+            <div class="w-full md:w-1/2">
+              <span
+                class="text-indigo-600 font-bold text-xs uppercase tracking-widest"
+                >Top Quality</span
+              >
+              <h2
+                class="text-4xl font-extrabold text-slate-800 mt-2 leading-tight"
+              >
+                Top-Selling Medical<br />Equipment
+              </h2>
+            </div>
+            <div
+              class="w-full md:w-1/2 flex flex-col md:items-end mt-4 md:mt-0"
+            >
+              <p class="text-gray-500 max-w-sm md:text-right mb-6">
+                From Essential Disposables To Advanced Diagnostic Systems — Find
+                Everything Your Facility Needs To Deliver Quality Care.
+              </p>
+              <div class="flex">
+                <button
+                  id="prevBtn"
+                  class="w-12 h-12 rounded-full border-2 border-teal-200 flex items-center justify-center text-teal-500 hover:bg-teal-500 hover:text-white transition-all mr-4"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="2"
+                    stroke="currentColor"
+                    class="w-6 h-6"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18"
+                    />
+                  </svg>
+                </button>
+                <button
+                  id="nextBtn"
+                  class="w-12 h-12 rounded-full border-2 border-teal-200 flex items-center justify-center text-teal-500 hover:bg-teal-500 hover:text-white transition-all"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="2"
+                    stroke="currentColor"
+                    class="w-6 h-6"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative overflow-hidden">
+            <div
+              id="sliderTrack"
+              class="flex transition-transform duration-500 -mx-2"
+            >
+              <div class="product-card min-w-full md:min-w-[33.333%] px-2">
+                <div
+                  class="card-gradient rounded-3xl p-8 h-[450px] flex flex-col justify-between text-white relative"
+                >
+                  <div class="flex justify-center items-center h-48">
+                    <img
+                      src="images/machine-img-1.png"
+                      alt="MRI"
+                      class="max-h-full object-contain mix-blend-multiply"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div>
+                    <div class="flex justify-between items-center mb-6">
+                      <h3 class="text-2xl font-semibold">MRI Machine</h3>
+                      <span class="text-xl">₹ 50,000</span>
+                    </div>
+                    <div
+                      class="flex justify-between items-center pt-4 border-t border-white/30"
+                    >
+                      <a
+                        href="#"
+                        class="bg-white text-teal-600 px-6 py-2 rounded-full font-medium flex items-center hover:bg-black transition"
+                      >
+                        Add To Cart <span class="ml-2">→</span>
+                      </a>
+                      <a
+                        href="#"
+                        class="text-sm border-b border-white hover:text-blue-700 transition-all"
+                        >View Details</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="product-card min-w-full md:min-w-[33.333%] px-2">
+                <div
+                  class="card-gradient rounded-3xl p-8 h-[450px] flex flex-col justify-between text-white"
+                >
+                  <div class="flex justify-center items-center h-48">
+                    <img
+                      src="images/machine-img-2.png"
+                      alt="X-Ray"
+                      class="max-h-full object-contain mix-blend-multiply"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div>
+                    <div class="flex justify-between items-center mb-6">
+                      <h3 class="text-2xl font-semibold">X-Ray Machine</h3>
+                      <span class="text-xl">₹ 50,000</span>
+                    </div>
+                    <div
+                      class="flex justify-between items-center pt-4 border-t border-white/30"
+                    >
+                      <a
+                        href="#"
+                        class="bg-white text-teal-600 px-6 py-2 rounded-full font-medium flex items-center hover:bg-black transition"
+                      >
+                        Add To Cart <span class="ml-2">→</span>
+                      </a>
+                      <a
+                        href="#"
+                        class="text-sm border-b border-white hover:text-blue-700 transition-all"
+                        >View Details</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="product-card min-w-full md:min-w-[33.333%] px-2">
+                <div
+                  class="card-gradient rounded-3xl p-8 h-[450px] flex flex-col justify-between text-white"
+                >
+                  <div class="flex justify-center items-center h-48">
+                    <img
+                      src="images/machine-img-3.png"
+                      alt="EKG"
+                      class="max-h-full object-contain mix-blend-multiply z-10"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div>
+                    <div class="flex justify-between items-center mb-6">
+                      <h3 class="text-2xl font-semibold">EKG Machine</h3>
+                      <span class="text-xl">₹ 50,000</span>
+                    </div>
+                    <div
+                      class="flex justify-between items-center pt-4 border-t border-white/30"
+                    >
+                      <a
+                        href="#"
+                        class="bg-white text-teal-600 px-6 py-2 rounded-full font-medium flex items-center hover:bg-black transition-all"
+                      >
+                        Add To Cart <span class="ml-2">→</span>
+                      </a>
+                      <a
+                        href="#"
+                        class="text-sm border-b border-white hover:text-blue-700 transition-all"
+                        >View Details</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="product-card min-w-full md:min-w-[33.333%] px-2">
+                <div
+                  class="card-gradient rounded-3xl p-8 h-[450px] flex flex-col justify-between text-white"
+                >
+                  <div class="flex justify-center items-center h-48">
+                    <img
+                      src="images/machine-img-1.png"
+                      alt="Lab"
+                      class="max-h-full object-contain mix-blend-multiply"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div>
+                    <div class="flex justify-between items-center mb-6">
+                      <h3 class="text-2xl font-semibold">Lab Analyzer</h3>
+                      <span class="text-xl">₹ 75,000</span>
+                    </div>
+                    <div
+                      class="flex justify-between items-center pt-4 border-t border-white/30"
+                    >
+                      <button
+                        class="bg-white text-teal-600 px-6 py-2 rounded-full font-medium flex items-center"
+                      >
+                        Add To Cart <span class="ml-2">→</span>
+                      </button>
+                      <a href="#" class="text-sm border-b border-white"
+                        >View Details</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- machine section ends -->
+
+      <!-- Trusted Section Starts -->
+      <section class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-wrap -mx-4 mb-12">
+          <div class="w-full lg:w-1/2 px-4 mb-4 lg:mb-0">
+            <span
+              class="text-indigo-500 text-xs font-bold uppercase tracking-widest block mb-2"
+              >Top Quality</span
+            >
+            <h2
+              class="text-3xl md:text-4xl font-extrabold text-slate-800 leading-tight"
+            >
+              Trusted Partner In <br />
+              Healthcare Supply
+            </h2>
+          </div>
+          <div class="w-full lg:w-1/2 px-4 flex items-end">
+            <p class="text-gray-500 text-sm md:text-base max-w-lg lg:ml-auto">
+              From Essential Disposables To Advanced Diagnostic Systems — Find
+              Everything Your Facility Needs To Deliver Quality Care.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap -mx-4">
+          <div class="w-full lg:w-5/12 px-4 mb-12 lg:mb-0">
+            <div
+              class="accordion-item active bg-cyan-50 rounded-lg mb-4 border-l-4 border-indigo-500 transition-all duration-300"
+            >
+              <div
+                class="cursor-pointer p-6 flex justify-between items-center"
+                onclick="toggleAccordion(this)"
+              >
+                <div class="flex items-center">
+                  <span class="text-indigo-500 mr-3 text-xl">🛡️</span>
+                  <h3 class="font-bold text-indigo-900">Certified Quality</h3>
+                </div>
+                <span
+                  class="arrow-icon text-indigo-500 transition-transform duration-300"
+                  >▼</span
+                >
+              </div>
+              <div class="accordion-content px-6 pb-6">
+                <p class="text-gray-500 text-xs md:text-sm leading-relaxed">
+                  Placerat Quis Eget Ac Porttitor Ac Ac Sed Libero Tellus. Ut
+                  Sed Arcu Arcu Et Ullamcorper Sed Posuere. Neque Blandit Orci
+                  Eu Interdum Rhoncus Cras Urna Convallis.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="accordion-item bg-cyan-50 rounded-lg mb-4 border-l-4 border-transparent transition-all duration-300"
+            >
+              <div
+                class="cursor-pointer p-6 flex justify-between items-center"
+                onclick="toggleAccordion(this)"
+              >
+                <div class="flex items-center">
+                  <span class="text-indigo-500 mr-3 text-xl">🚚</span>
+                  <h3 class="font-bold text-indigo-900">Fast Delivery</h3>
+                </div>
+                <span
+                  class="arrow-icon text-indigo-500 transition-transform duration-300"
+                  >▼</span
+                >
+              </div>
+              <div class="accordion-content px-6 pb-6">
+                <p class="text-gray-500 text-xs md:text-sm leading-relaxed">
+                  Global logistics network ensuring your medical supplies reach
+                  your facility with priority handling and real-time tracking.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="accordion-item bg-cyan-50 rounded-lg mb-4 border-l-4 border-transparent transition-all duration-300"
+            >
+              <div
+                class="cursor-pointer p-6 flex justify-between items-center"
+                onclick="toggleAccordion(this)"
+              >
+                <div class="flex items-center">
+                  <span class="text-indigo-500 mr-3 text-xl">🎧</span>
+                  <h3 class="font-bold text-indigo-900">Expert Support</h3>
+                </div>
+                <span
+                  class="arrow-icon text-indigo-500 transition-transform duration-300"
+                  >▼</span
+                >
+              </div>
+              <div class="accordion-content px-6 pb-6">
+                <p class="text-gray-500 text-xs md:text-sm leading-relaxed">
+                  Technical guidance from certified biomedical engineers
+                  available 24/7 for equipment installation and maintenance.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="accordion-item bg-cyan-50 rounded-lg border-l-4 border-transparent transition-all duration-300"
+            >
+              <div
+                class="cursor-pointer p-6 flex justify-between items-center"
+                onclick="toggleAccordion(this)"
+              >
+                <div class="flex items-center">
+                  <span class="text-indigo-500 mr-3 text-xl">💰</span>
+                  <h3 class="font-bold text-indigo-900">Competitive Pricing</h3>
+                </div>
+                <span
+                  class="arrow-icon text-indigo-500 transition-transform duration-300"
+                  >▼</span
+                >
+              </div>
+              <div class="accordion-content px-6 pb-6">
+                <p class="text-gray-500 text-xs md:text-sm leading-relaxed">
+                  Optimized supply chains allow us to offer the highest quality
+                  equipment at industry-leading price points.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="w-full lg:w-7/12 px-4">
+            <div class="flex flex-wrap -mx-2">
+              <div class="w-full sm:w-1/2 px-2">
+                <div class="mb-4">
+                  <img
+                    src="images/trusted-img-1.png"
+                    alt="Laboratory"
+                    class="w-full h-48 md:h-60 object-cover rounded-2xl shadow-md"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="mb-4 sm:mb-0">
+                  <img
+                    src="images/trusted-img-2.png"
+                    alt="Medical Staff"
+                    class="w-full h-48 md:h-60 object-cover rounded-2xl shadow-md"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="w-full sm:w-1/2 px-2">
+                <img
+                  src="images/trusted-img-3.png"
+                  alt="Surgery Room"
+                  class="w-full h-full min-h-[400px] lg:min-h-[500px] object-cover rounded-2xl shadow-md"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Trusted Section Ends -->
+
+      <!-- Rating Section Starts -->
+      <section class="py-12 md:py-20 overflow-hidden">
+        <div class="container mx-auto px-4 md:px-6 max-w-6xl">
+          <div class="flex flex-wrap items-start mb-10 md:mb-16">
+            <div class="w-full lg:w-3/5 mb-6 lg:mb-0 text-center lg:text-left">
+              <span
+                class="text-indigo-600 font-bold uppercase tracking-widest text-xs block mb-3"
+              >
+                Get Started Now
+              </span>
+              <h2
+                class="text-2xl md:text-5xl font-extrabold text-slate-900 leading-tight"
+              >
+                Ready To Equip Your Facility With The Best In Medical
+                Technology?
+              </h2>
+            </div>
+            <div class="w-full lg:w-2/5 text-center lg:text-left">
+              <p
+                class="text-gray-500 text-sm md:text-base leading-relaxed mb-6 lg:pl-10"
+              >
+                We Take Pride In Being The Trusted Choice Of Leading Hospitals.
+                Here’s What Our Partners Have To Say.
+              </p>
+              <div class="lg:pl-10">
+                <a
+                  href="#"
+                  class="bg-[#33bfc0] hover:bg-[#2da9aa] text-white px-8 py-3 rounded-full font-semibold text-sm transition-all inline-flex items-center"
+                >
+                  Get Started Now <span class="ml-2">→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col lg:flex-row -mx-4">
+            <div
+              class="w-full lg:w-1/4 px-4 mb-10 lg:mb-0 flex flex-col items-center"
+            >
+              <div
+                id="thumbContainer"
+                class="flex flex-row lg:flex-col items-center justify-center py-6 w-full space-x-6 lg:space-x-0 lg:space-y-8"
+              >
+                <div
+                  class="w-24 h-24 md:w-28 md:h-28 rounded-3xl overflow-hidden cursor-pointer border-4 border-transparent thumb-item"
+                  data-index="0"
+                >
+                  <img
+                    src="images/rating-img-1.png"
+                    class="w-full h-full object-cover"
+                    loading="lazy"
+                    alt="rating-img-1"
+                  />
+                </div>
+                <div
+                  class="w-24 h-24 md:w-28 md:h-28 rounded-3xl overflow-hidden cursor-pointer active-testimonial thumb-item"
+                  data-index="1"
+                >
+                  <img
+                    src="images/rating-img-2.png"
+                    class="w-full h-full object-cover"
+                    loading="lazy"
+                    alt="rating-img-2"
+                  />
+                </div>
+                <div
+                  class="w-24 h-24 md:w-28 md:h-28 rounded-3xl overflow-hidden cursor-pointer border-4 border-transparent thumb-item"
+                  data-index="2"
+                >
+                  <img
+                    src="images/rating-img-3.png"
+                    class="w-full h-full object-cover"
+                    loading="lazy"
+                    alt="rating-img-3"
+                  />
+                </div>
+              </div>
+
+              <div class="flex mt-4 lg:mt-8">
+                <a
+                  href="javascript:void(0)"
+                  id="testPrev"
+                  class="w-10 h-10 rounded-full border border-teal-400 flex items-center justify-center text-teal-500 hover:bg-teal-50 mr-3"
+                >
+                  <span class="lg:rotate-0 -rotate-90">↑</span>
+                </a>
+                <a
+                  href="javascript:void(0)"
+                  id="testNext"
+                  class="w-10 h-10 rounded-full border border-teal-400 flex items-center justify-center text-teal-500 hover:bg-teal-50"
+                >
+                  <span class="lg:rotate-0 -rotate-90">↓</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="w-full lg:w-3/4 px-4">
+              <div
+                class="bg-[#e0f9f9] rounded-[2.5rem] md:rounded-[3rem] p-8 md:p-16 h-full relative overflow-hidden text-center lg:text-left"
+              >
+                <div
+                  class="absolute -top-6 -right-6 lg:top-10 lg:right-10 text-[#33bfc0]/10 text-[10rem] lg:text-[15rem] leading-none select-none"
+                >
+                  “
+                </div>
+
+                <div id="testimonialContent">
+                  <h3
+                    class="text-xl md:text-4xl font-bold text-indigo-700 mb-6 md:mb-8 relative z-10"
+                  >
+                    “Our Diagnostic Centers Rely Heavily On Accurate And Durable
+                    Equipment.”
+                  </h3>
+                  <p
+                    class="text-gray-600 text-sm md:text-lg leading-relaxed mb-8 md:mb-10 relative z-10 max-w-2xl mx-auto lg:mx-0"
+                  >
+                    MedPro Solutions not only provided high-quality devices but
+                    also guided us in selecting the right models for our needs.
+                    Their team is knowledgeable, transparent, and dedicated to
+                    helping healthcare providers like us grow with confidence.
+                  </p>
+
+                  <div class="mt-auto">
+                    <h4 class="text-lg md:text-xl font-bold text-slate-900">
+                      Anita Verma
+                    </h4>
+                    <p class="text-gray-500 text-xs md:text-sm">
+                      Senior Administrator, Apollo Healthcare
+                    </p>
+                    <div
+                      class="mt-6 border-t border-dotted border-gray-300 pt-4 flex items-center justify-center lg:justify-between"
+                    >
+                      <div class="flex text-indigo-500 text-lg">★★★★★</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Rating Section Ends -->
+
+      <!-- Blog Section Starts -->
+      <section class="overflow-hidden" id="blog">
+        <div class="container mx-auto px-6 max-w-6xl">
+          <div class="flex flex-wrap items-start">
+            <div class="w-full lg:w-3/5 mb-6 lg:mb-0">
+              <span
+                class="text-indigo-600 font-bold uppercase tracking-widest text-xs block mb-3"
+              >
+                Our Blog
+              </span>
+              <h2
+                class="text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight"
+              >
+                Insights & Innovations In<br />Healthcare Technology
+              </h2>
+            </div>
+
+            <div class="w-full lg:w-2/5">
+              <p class="text-gray-500 text-base leading-relaxed mb-6">
+                Stay Updated With The Latest Trends, Expert Opinions, And
+                Product Insights That Are Shaping The Future Of Healthcare.
+              </p>
+
+              <div class="flex flex-wrap items-center justify-between">
+                <a
+                  href="#"
+                  class="bg-[#33bfc0] hover:bg-[#2da9aa] text-white px-8 py-3 rounded-full font-semibold text-sm transition-all flex items-center mb-4 lg:mb-0"
+                >
+                  See All <span class="ml-2">→</span>
+                </a>
+
+                <div class="flex">
+                  <a
+                    href="javascript:void(0)"
+                    id="blogPrev"
+                    class="w-10 h-10 rounded-full border border-teal-400 flex items-center justify-center text-teal-500 hover:bg-teal-50 transition-colors mr-3 select-none"
+                  >
+                    <span class="text-lg">←</span>
+                  </a>
+                  <a
+                    href="javascript:void(0)"
+                    id="blogNext"
+                    class="w-10 h-10 rounded-full border border-teal-400 flex items-center justify-center text-teal-500 hover:bg-teal-50 transition-colors select-none"
+                  >
+                    <span class="text-lg">→</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            id="blogContainer"
+            class="flex overflow-x-auto no-scrollbar snap-x snap-mandatory -mx-3 mt-12 scroll-smooth"
+          >
+            <div
+              class="flex-none w-full sm:w-1/2 lg:w-1/3 px-3 mb-6 snap-start"
+            >
+              <div
+                class="rounded-3xl overflow-hidden shadow-lg h-full flex flex-col"
+              >
+                <div class="h-64 overflow-hidden">
+                  <img
+                    src="images/blog-img-1.png"
+                    class="w-full h-full object-cover"
+                    alt="Blog Image"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="blog-gradient p-8 flex-grow text-white">
+                  <h3 class="text-xl font-bold mb-4">
+                    “Choosing The Right Diagnostic Equipment For Your Clinic”
+                  </h3>
+                  <p class="text-white/80 text-sm mb-6 leading-relaxed">
+                    Selecting Diagnostic Devices Can Be Overwhelming — Learn How
+                    To Evaluate Accuracy, Certifications, And Long-Term
+                    Maintenance Before Making A Purchase.
+                  </p>
+                  <a
+                    href="#"
+                    class="inline-flex items-center text-sm font-semibold hover:underline"
+                    >Read More <span class="ml-2">→</span></a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="flex-none w-full sm:w-1/2 lg:w-1/3 px-3 mb-6 snap-start"
+            >
+              <div
+                class="rounded-3xl overflow-hidden shadow-lg h-full flex flex-col"
+              >
+                <div class="h-64 overflow-hidden">
+                  <img
+                    src="images/blog-img-2.png"
+                    class="w-full h-full object-cover"
+                    alt="Blog Image"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="blog-gradient p-8 flex-grow text-white">
+                  <h3 class="text-xl font-bold mb-4">
+                    “Choosing The Right Diagnostic Equipment For Your Clinic”
+                  </h3>
+                  <p class="text-white/80 text-sm mb-6 leading-relaxed">
+                    Selecting Diagnostic Devices Can Be Overwhelming — Learn How
+                    To Evaluate Accuracy, Certifications, And Long-Term
+                    Maintenance Before Making A Purchase.
+                  </p>
+                  <a
+                    href="#"
+                    class="inline-flex items-center text-sm font-semibold hover:underline"
+                    >Read More <span class="ml-2">→</span></a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="flex-none w-full sm:w-1/2 lg:w-1/3 px-3 mb-6 snap-start"
+            >
+              <div
+                class="rounded-3xl overflow-hidden shadow-lg h-full flex flex-col"
+              >
+                <div class="h-64 overflow-hidden">
+                  <img
+                    src="images/blog-img-3.png"
+                    class="w-full h-full object-cover"
+                    alt="Blog Image"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="blog-gradient p-8 flex-grow text-white">
+                  <h3 class="text-xl font-bold mb-4">
+                    “Choosing The Right Diagnostic Equipment For Your Clinic”
+                  </h3>
+                  <p class="text-white/80 text-sm mb-6 leading-relaxed">
+                    Selecting Diagnostic Devices Can Be Overwhelming — Learn How
+                    To Evaluate Accuracy, Certifications, And Long-Term
+                    Maintenance Before Making A Purchase.
+                  </p>
+                  <a
+                    href="#"
+                    class="inline-flex items-center text-sm font-semibold hover:underline"
+                    >Read More <span class="ml-2">→</span></a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="flex-none w-full sm:w-1/2 lg:w-1/3 px-3 mb-6 snap-start"
+            >
+              <div
+                class="rounded-3xl bg-slate-100 h-full flex items-center justify-center border-2 border-dashed border-slate-300 min-h-[500px]"
+              >
+                <span class="text-slate-400">Next Article Coming Soon</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Blog Section Ends -->
+
+      <!-- Team Section Starts -->
+      <section class="py-16 overflow-hidden">
+        <div class="container mx-auto px-6 max-w-6xl">
+          <div class="flex flex-wrap items-start">
+            <div class="w-full lg:w-1/2 mb-6 lg:mb-0">
+              <span
+                class="text-indigo-600 font-bold uppercase tracking-widest text-xs block mb-3"
+              >
+                Our Team
+              </span>
+              <h2
+                class="text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight"
+              >
+                Meet The People Behind<br />MedPro Solutions
+              </h2>
+            </div>
+
+            <div class="w-full lg:w-1/2 lg:pl-12">
+              <p class="text-gray-500 text-base leading-relaxed mb-6">
+                Our Strength Lies In The Dedication And Expertise Of Our People.
+                At MedPro Solutions, We're A Team Of Innovators, Engineers, And
+                Healthcare Specialists.
+              </p>
+
+              <div class="flex justify-start lg:justify-end">
+                <a
+                  href="javascript:void(0)"
+                  id="teamprevBtn"
+                  class="w-10 h-10 rounded-full border border-teal-400 flex items-center justify-center text-teal-500 hover:bg-teal-50 transition-colors mr-3 select-none"
+                >
+                  <span class="text-lg">←</span>
+                </a>
+                <a
+                  href="javascript:void(0)"
+                  id="teamnextBtn"
+                  class="w-10 h-10 rounded-full border border-teal-400 flex items-center justify-center text-teal-500 hover:bg-teal-50 transition-colors select-none"
+                >
+                  <span class="text-lg">→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            id="carouselContainer"
+            class="flex overflow-x-auto no-scrollbar snap-x snap-mandatory -mx-3 mt-12 scroll-smooth"
+          >
+            <div
+              class="flex-none w-full sm:w-1/2 md:w-1/3 lg:w-1/4 px-3 mb-6 snap-start"
+            >
+              <div
+                class="rounded-3xl overflow-hidden shadow-sm h-[320px] bg-slate-100"
+              >
+                <img
+                  src="images/team-img-1.png"
+                  class="w-full h-full object-cover"
+                  alt="Team Member"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            <div
+              class="flex-none w-full sm:w-1/2 md:w-1/3 lg:w-1/4 px-3 mb-6 snap-start"
+            >
+              <div
+                class="rounded-3xl overflow-hidden shadow-sm h-[320px] bg-slate-100"
+              >
+                <img
+                  src="images/team-img-2.png"
+                  class="w-full h-full object-cover"
+                  alt="Team Member"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            <div
+              class="flex-none w-full sm:w-1/2 md:w-1/3 lg:w-1/4 px-3 mb-6 snap-start"
+            >
+              <div
+                class="rounded-3xl overflow-hidden shadow-sm h-[320px] bg-slate-100"
+              >
+                <img
+                  src="images/team-img-3.png"
+                  class="w-full h-full object-cover"
+                  alt="Team Member"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            <div
+              class="flex-none w-full sm:w-1/2 md:w-1/3 lg:w-1/4 px-3 mb-6 snap-start"
+            >
+              <div
+                class="rounded-3xl overflow-hidden shadow-sm h-[320px] bg-slate-100"
+              >
+                <img
+                  src="images/team-img-4.png"
+                  class="w-full h-full object-cover"
+                  alt="Team Member"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            <div
+              class="flex-none w-full sm:w-1/2 md:w-1/3 lg:w-1/4 px-3 mb-6 snap-start"
+            >
+              <div
+                class="rounded-3xl bg-gray-100 h-[320px] flex items-center justify-center border-2 border-dashed border-gray-300"
+              >
+                <span class="text-gray-400 text-sm">Extra Photo 1</span>
+              </div>
+            </div>
+            <div
+              class="flex-none w-full sm:w-1/2 md:w-1/3 lg:w-1/4 px-3 mb-6 snap-start"
+            >
+              <div
+                class="rounded-3xl bg-gray-100 h-[320px] flex items-center justify-center border-2 border-dashed border-gray-300"
+              >
+                <span class="text-gray-400 text-sm">Extra Photo 2</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Team Section Ends -->
+
+      <!-- Subscribe Section Starts -->
+      <section class="md:py-6" id="contact">
+        <div class="container mx-auto px-6 max-w-7xl">
+          <div
+            class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-start mb-10"
+          >
+            <div>
+              <p
+                class="text-[#5d5ad1] font-bold text-xs uppercase tracking-[0.2em] mb-4"
+              >
+                Get Started Now
+              </p>
+              <h2
+                class="text-4xl md:text-5xl lg:text-4xl font-extrabold text-[#1a1a1a] leading-[1.15]"
+              >
+                Ready To Equip Your Facility With The Best In Medical
+                Technology?
+              </h2>
+            </div>
+
+            <div class="flex flex-col space-y-10 pt-2">
+              <p
+                class="text-gray-500 text-lg md:text-l leading-relaxed max-w-xl"
+              >
+                Whether You're Upgrading Your Hospital Infrastructure, Setting
+                Up A New Diagnostic Lab, Or Expanding Your Clinical Operations,
+                Our Team Is Here To Guide You Every Step Of The Way.
+              </p>
+
+              <div class="flex flex-wrap gap-4">
+                <a
+                  href="#"
+                  class="bg-[#33bfc0] hover:bg-[#2da9aa] text-white px-8 py-4 rounded-full font-bold flex items-center transition-all duration-300"
+                >
+                  Get Started Now <span class="ml-3">→</span>
+                </a>
+                <a
+                  href="#"
+                  class="border-2 border-[#33bfc0]/30 text-[#33bfc0] hover:border-[#33bfc0] px-8 py-4 rounded-full font-bold flex items-center transition-all duration-300"
+                >
+                  Free Consultation <span class="ml-3">→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="relative rounded-[3rem] md:rounded-[4.5rem] overflow-hidden min-h-[350px] flex items-center justify-center p-6 shadow-l"
+          >
+            <div class="absolute inset-0 z-0">
+              <img
+                src="images/subscribe-bg-img.png"
+                alt="Medical Background"
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-r from-slate-900/80 to-slate-900/40"
+              ></div>
+            </div>
+
+            <div class="relative z-10 w-full max-w-4xl text-center">
+              <h3
+                class="text-white text-3xl md:text-5xl font-bold mb-12 tracking-tight leading-tight"
+              >
+                Let's Build A Healthier Future - Together.
+              </h3>
+
+              <div
+                class="max-w-2xl mx-auto flex flex-col sm:flex-row items-center gap-4 bg-white/10 backdrop-blur-md p-2 rounded-[2rem] sm:rounded-full border border-white/20"
+              >
+                <input
+                  type="email"
+                  placeholder="abc@xyz.com"
+                  class="w-full bg-white text-gray-900 px-8 py-5 rounded-full focus:outline-none focus:ring-2 focus:ring-[#33bfc0] placeholder:text-gray-400"
+                />
+                <a
+                  class="w-full sm:w-auto whitespace-nowrap bg-[#33bfc0] hover:bg-[#2da9aa] text-white px-10 py-5 rounded-full font-extrabold transition-all active:scale-95 flex items-center justify-center"
+                >
+                  Subscribe Now <span class="ml-3 text-xl">→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Subscribe Section Ends -->
+    </main>
+
+    <!-- Footer Section Starts -->
+    <footer class="bg-[#F6F7FB] pt-20 pb-10">
+      <div class="container mx-auto px-4 lg:px-12">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16"
+        >
+          <div>
+            <div class="text-3xl font-bold mb-6">
+              <span class="text-[#7D66D9]">Equip</span
+              ><span class="text-[#4DBCC1]">Med</span>
+            </div>
+            <p class="text-gray-500 text-sm leading-relaxed mb-8">
+              MedPro Solutions Is A Trusted Supplier Of Certified Medical
+              Equipment And Technology Solutions, Serving Hospitals, Clinics,
+              And Diagnostic Centers Nationwide.
+            </p>
+            <div class="flex gap-4">
+              <a href="#" class="footer-social-icon hover:text-blue-700"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" class="footer-social-icon hover:text-blue-700"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="footer-social-icon hover:text-blue-700"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="#" class="footer-social-icon hover:text-blue-700"
+                ><i class="fa-solid fa-globe"></i
+              ></a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-xl font-bold text-gray-800 mb-8">Quick Links</h4>
+            <ul class="space-y-4 text-gray-500 text-sm">
+              <li>
+                <a href="index.html" class="hover:text-[#4DBCC1]">Home</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#4DBCC1]">About Us</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#4DBCC1]">Shop Equipment</a>
+              </li>
+              <li><a href="#" class="hover:text-[#4DBCC1]">Blog</a></li>
+              <li>
+                <a href="#" class="hover:text-[#4DBCC1]">Contact Us</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#4DBCC1]">Request A Quote</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-xl font-bold text-gray-800 mb-8">Support</h4>
+            <ul class="space-y-4 text-gray-500 text-sm">
+              <li><a href="#" class="hover:text-[#4DBCC1]">FAQs</a></li>
+              <li>
+                <a href="#" class="hover:text-[#4DBCC1]">Shipping & Delivery</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#4DBCC1]">Returns & Warranty</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#4DBCC1]">Privacy Policy</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#4DBCC1]">Terms & Conditions</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-xl font-bold text-gray-800 mb-8">Get In Touch</h4>
+            <div class="space-y-6">
+              <div class="flex gap-4 flex justify-center items-center">
+                <div class="footer-contact-icon hover:text-blue-700">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <p class="text-gray-500 text-sm leading-snug">
+                  MedPro Solutions Pvt. Ltd.<br />
+                  123 HealthTech Avenue, New Delhi, India
+                </p>
+              </div>
+              <div class="flex gap-4">
+                <div class="footer-contact-icon hover:text-blue-700">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <p class="text-gray-500 text-sm hover:text-[#4DBCC1]">
+                  <a href="tel:+91 98765 43210"> +91 98765 43210 </a>
+                </p>
+              </div>
+              <div class="flex gap-4">
+                <div class="footer-contact-icon hover:text-blue-700">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <p class="text-gray-500 text-sm hover:text-[#4DBCC1]">
+                  <a href="mailto:info@equipmed.com"> info@equipmed.com</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-8 border-t border-gray-200 text-center">
+          <p class="text-gray-500 text-sm">
+            © 2025
+            <a href="index.html" class="hover:text-blue-700 transition-all">
+              MedPro Solutions.</a
+            >
+            All Rights Reserved. Delivering Innovation For Better Care.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer Section Ends -->
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
